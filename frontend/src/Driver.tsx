@@ -1,4 +1,5 @@
-import { useEffect, useState, useRef } from "react";
+import { previewHubs } from "./preview";
+import { useEffect, useState, useRef, useMemo } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { QRCodeSVG } from "qrcode.react";
 import {
@@ -754,6 +755,12 @@ export default function Driver() {
       back: boolean;
     }>(),
     [tracking, track] = useState<Point>();
+  const [showExamples, setExamples] = useState(true);
+  const examples = useMemo(
+    () =>
+      p.mode === "live" && !trip ? previewHubs(p.dest.point, p.vehicle) : [],
+    [p.mode, p.dest.point, p.vehicle, trip],
+  );
   const [near, nearby] = useState(false),
     [radius, range] = useState(1000),
     [kind, filter] = useState("All"),
@@ -913,9 +920,18 @@ export default function Driver() {
     );
   const browsing = near && !trip;
   const match = (pt: Point) => !browsing || distance(pt) <= radius;
-  const inventory = c.hubs.filter(
+  const noReports =
+    p.mode === "live" &&
+    !c.hubs.some((x) => x.verified && distance(x.point) <= radius);
+  const canPreview =
+    browsing &&
+    noReports &&
+    kind !== "Mapped" &&
+    examples.some((x) => match(x.point));
+  const preview = canPreview && showExamples;
+  const inventory = (preview ? examples : c.hubs).filter(
     (x) =>
-      (p.mode !== "live" || x.verified) &&
+      (preview || p.mode !== "live" || x.verified) &&
       match(x.point) &&
       (!browsing ||
         kind === "All" ||
@@ -933,6 +949,7 @@ export default function Driver() {
   const found: (Hub | Mapped)[] = [...inventory, ...records].sort(
     (a, b) => distance(a.point) - distance(b.point),
   );
+  const sample = preview ? inventory.find((x) => x.id === detail) : undefined;
   const list = visible ? options : options.slice(0, 3);
   const onlyRoute = trip ? !trip.option : normal;
   const drive = trip?.drive || (normal ? d : chosen.drive);
@@ -957,7 +974,7 @@ export default function Driver() {
         onMapped={(id) => showMap(records.find((x) => x.id === id))}
         zones={c.zones}
         onHub={(x) => {
-          if (!pick) inspect(x.id);
+          if (!pick || x.preview) inspect(x.id);
           else choose(pick, { name: x.name, point: x.point });
         }}
         onPoint={
@@ -1241,10 +1258,34 @@ export default function Driver() {
                         </button>
                       ))}
                     </div>
+                    {canPreview && (
+                      <div className="previewNotice">
+                        <span>
+                          {preview
+                            ? "Demo prices and spaces · No live reports here"
+                            : "No live reports here"}
+                        </span>
+                        <button
+                          className="soft"
+                          onClick={() => setExamples(!showExamples)}
+                        >
+                          {preview ? "Hide demo" : "Show demo"}
+                        </button>
+                      </div>
+                    )}
                     <p className="nearInfo">
                       {found.length} sites ·{" "}
-                      {inventory.reduce((a, b) => a + b.available, 0)}{" "}
-                      {p.mode === "live" ? "reported" : "simulated"} free slots
+                      {inventory.length ? (
+                        <>
+                          {inventory.reduce((a, b) => a + b.available, 0)}{" "}
+                          {p.mode === "live" && !preview
+                            ? "reported"
+                            : "simulated"}{" "}
+                          free slots
+                        </>
+                      ) : (
+                        "Availability unknown"
+                      )}{" "}
                       · Straight-line distances
                     </p>
                     {found.length === 0 && (
@@ -1279,16 +1320,25 @@ export default function Driver() {
                               {distance(x.point)} m ·{" "}
                               {m
                                 ? "OSM · " + m.access
-                                : h.residential
-                                  ? "Residential · Demo host"
-                                  : p.mode === "live"
-                                    ? "Operator"
-                                    : "Demo lot"}
+                                : h.preview
+                                  ? h.residential
+                                    ? "Residential · Simulated"
+                                    : "Simulated lot"
+                                  : h.residential
+                                    ? p.mode === "live"
+                                      ? "Residential · Operator"
+                                      : "Residential · Demo host"
+                                    : p.mode === "live"
+                                      ? "Operator"
+                                      : "Demo lot"}
                             </small>
                           </div>
                           <div className="right">
                             {m ? (
-                              <small>Slots unknown</small>
+                              <>
+                                <small>Slots unknown</small>
+                                <small>Price unknown</small>
+                              </>
                             ) : (
                               <>
                                 <b className="green">
@@ -1406,11 +1456,27 @@ export default function Driver() {
                         <ChevronDown />
                       </button>
                     </div>
-                    {!options.length && (
-                      <p>
-                        No open parking fits your {data.limit} m walking limit.
-                        Try a different destination or change preferences.
-                      </p>
+                    {!options.length && noReports ? (
+                      <button
+                        className="soft w-full"
+                        onClick={() => {
+                          filter("All");
+                          nearby(true);
+                        }}
+                      >
+                        No live reports nearby ·{" "}
+                        {examples.length
+                          ? "View demo slots and prices"
+                          : "View mapped parking"}
+                      </button>
+                    ) : (
+                      !options.length && (
+                        <p>
+                          No open parking fits your {data.limit} m walking
+                          limit. Try a different destination or change
+                          preferences.
+                        </p>
+                      )
                     )}
                     {list.map((o) => (
                       <motion.div
@@ -1491,7 +1557,10 @@ export default function Driver() {
                   {near ? (
                     <>
                       <button className="primary" onClick={() => nearby(false)}>
-                        Compare parking routes <ArrowRight />
+                        {preview
+                          ? "Back to live routes"
+                          : "Compare parking routes"}{" "}
+                        <ArrowRight />
                       </button>
                       <small>
                         Choose a listing above to inspect slots and access
@@ -1577,6 +1646,29 @@ export default function Driver() {
           >
             View map record
           </a>
+        </Modal>
+      )}
+      {sample && (
+        <Modal title={sample.name} close={close}>
+          <p>
+            Simulated {p.vehicle} parking · {distance(sample.point)} m from
+            destination
+          </p>
+          <div className="statgrid">
+            <div>
+              <strong>
+                {sample.available} / {sample[p.vehicle]}
+              </strong>
+              Free spaces
+            </div>
+            <div>
+              <strong>{money(sample.price)}</strong>Per hour
+            </div>
+          </div>
+          <p>
+            This example cannot be booked. Its location, availability and price
+            are simulated.
+          </p>
         </Modal>
       )}
       {h && (

@@ -444,7 +444,7 @@ function ParkingPins({ p }: { p: Props }) {
                 ? icon("", "pinDot " + style + (clear ? " subtle" : ""), 13, 13)
                 : icon(
                     "<b>" +
-                      (h.residential ? "H" : "P") +
+                      (h.preview ? "D" : h.residential ? "H" : "P") +
                       "</b><span>" +
                       availability +
                       "</span>",

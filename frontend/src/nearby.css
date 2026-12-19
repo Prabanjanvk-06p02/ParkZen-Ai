@@ -99,3 +99,21 @@
     height: 58%;
   }
 }
+.previewNotice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: var(--mint);
+  color: var(--green);
+  padding: 7px 10px;
+  margin-top: 9px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.previewNotice button {
+  white-space: nowrap;
+  padding: 6px 8px;
+  font-size: 12px;
+}
