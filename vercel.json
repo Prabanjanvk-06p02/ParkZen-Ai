@@ -1,1 +1,9 @@
-{"buildCommand":"npm run build","outputDirectory":"frontend/dist","rewrites":[{"source":"/(.*)","destination":"/index.html"}]}
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "frontend/dist",
+  "rewrites": [
+    { "source": "/simulator", "destination": "/index.html" },
+    { "source": "/operator", "destination": "/index.html" },
+    { "source": "/admin", "destination": "/index.html" }
+  ]
+}

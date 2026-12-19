@@ -21,6 +21,8 @@ ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(ROOT / ".env")
 PROD = os.getenv("APP_ENV", "local") != "local"
 URL = os.getenv("DATABASE_URL", f"sqlite:///{ROOT}/parkflow.db")
+if URL.startswith(("postgres://", "postgresql://")):
+    URL = "postgresql+psycopg://" + URL.split("://", 1)[1]
 engine = create_engine(
     URL,
     **(

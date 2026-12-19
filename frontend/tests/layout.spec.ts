@@ -57,6 +57,20 @@ test("map layout, sheet controls, contrast mode and reduced motion", async ({
     page.getByRole("button", { name: "Two-wheeler" }),
   ).toHaveAttribute("aria-pressed", "true");
 });
+test("HTML fallback cannot impersonate a working API", async ({ page }) => {
+  const sockets: string[] = [];
+  page.on("websocket", (socket) => sockets.push(socket.url()));
+  await page.route("**/api/health", (route) =>
+    route.fulfill({ contentType: "text/html", body: "<html>ParkZen</html>" }),
+  );
+  await page.goto("/");
+  await expect(page.getByRole("alert")).toContainText("VITE_API_URL");
+  expect(sockets).toHaveLength(0);
+  await page.unroute("**/api/health");
+  await page.getByRole("button", { name: "Reconnect" }).click();
+  await expect(page.locator(".destinationField")).toBeVisible();
+  await expect.poll(() => sockets.length).toBeGreaterThan(0);
+});
 test("service error recovery", async ({ page }) => {
   await page.route("**/api/health", (r) => r.abort());
   await page.goto("/");

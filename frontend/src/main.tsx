@@ -21,7 +21,7 @@ import {
   UserRound,
   Check,
 } from "lucide-react";
-import { base, qc, usePrefs, useData, toast } from "./core";
+import { ApiConfigurationError, base, qc, usePrefs, useData, toast } from "./core";
 import Driver from "./Driver";
 import { Profile, Login } from "./Panels";
 import "@fontsource-variable/inter";
@@ -81,6 +81,14 @@ function App() {
       timer = window.setTimeout(() => set(""), 4000);
     }
     window.addEventListener("toast", notify);
+    return () => {
+      window.removeEventListener("storage", resetPeer);
+      window.removeEventListener("toast", notify);
+      clearTimeout(timer);
+    };
+  }, []);
+  useEffect(() => {
+    if (!health.isSuccess) return;
     let ws: WebSocket,
       stop = false,
       retry: number;
@@ -100,13 +108,11 @@ function App() {
     }
     connect();
     return () => {
-      window.removeEventListener("storage", resetPeer);
       stop = true;
       ws.close();
       clearTimeout(retry);
-      window.removeEventListener("toast", notify);
     };
-  }, []);
+  }, [health.isSuccess]);
   const demo = p.mode !== "live" && health.data?.demo !== false,
     role = sessionStorage.role;
   return (
@@ -217,7 +223,11 @@ function App() {
         <div className="center failed" role="alert">
           <MapIcon />
           <h2>Connection lost</h2>
-          <p>Check that the ParkZen service is running, then reconnect.</p>
+          <p>
+            {health.error instanceof ApiConfigurationError
+              ? health.error.message
+              : "Check that the ParkZen service is running, then reconnect."}
+          </p>
           <button className="soft" onClick={() => health.refetch()}>
             Reconnect
           </button>

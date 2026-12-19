@@ -138,7 +138,11 @@ export const qc = new QueryClient({
     queries: { retry: 1, staleTime: 12000, refetchOnWindowFocus: false },
   },
 });
-export const base = import.meta.env.VITE_API_URL || "";
+export const base = (import.meta.env.VITE_API_URL || "")
+  .trim()
+  .replace(/\/+$/, "")
+  .replace(/\/api$/, "");
+export class ApiConfigurationError extends Error {}
 export async function api<T = any>(
   path: string,
   body?: any,
@@ -158,6 +162,14 @@ export async function api<T = any>(
     signal: signal || AbortSignal.timeout(30000),
   });
   const value = await res.json().catch(() => null);
+  if (
+    path === "health" &&
+    (res.status === 404 ||
+      (res.ok && (value?.ok !== true || typeof value?.demo !== "boolean")))
+  )
+    throw new ApiConfigurationError(
+      "ParkZen could not find its API. Check VITE_API_URL and redeploy the frontend.",
+    );
   if (res.status === 401 && sessionStorage.pfToken) {
     delete sessionStorage.pfToken;
     delete sessionStorage.role;
