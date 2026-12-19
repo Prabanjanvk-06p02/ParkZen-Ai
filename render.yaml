@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: parkflow-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: MAPBOX_TOKEN
+        sync: false

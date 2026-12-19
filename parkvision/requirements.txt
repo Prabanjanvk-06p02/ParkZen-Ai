@@ -1,0 +1,4 @@
+numpy>=1.26
+opencv-python>=4.9
+httpx>=0.28
+shapely>=2

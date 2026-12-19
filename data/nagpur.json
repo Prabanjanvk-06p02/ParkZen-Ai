@@ -1,0 +1,1505 @@
+{
+ "source": "© OpenStreetMap contributors, ODbL 1.0 https://www.openstreetmap.org/copyright",
+ "timestamp": "2026-12-18T16:06:51Z",
+ "places": [
+  {
+   "name": "Kamptee",
+   "point": [
+    21.2170645,
+    79.1964178
+   ]
+  },
+  {
+   "name": "Gandhi Gate",
+   "point": [
+    21.1451009,
+    79.1041029
+   ]
+  },
+  {
+   "name": "Hingna",
+   "point": [
+    21.0751769,
+    78.9683723
+   ]
+  },
+  {
+   "name": "Gayatri Nagar",
+   "point": [
+    21.1171312,
+    79.0480328
+   ]
+  },
+  {
+   "name": "Rajendra Nagar",
+   "point": [
+    21.1178513,
+    79.0216168
+   ]
+  },
+  {
+   "name": "Gopal Nagar",
+   "point": [
+    21.1156622,
+    79.0492284
+   ]
+  },
+  {
+   "name": "Bandu Soni Layout",
+   "point": [
+    21.1147516,
+    79.04559
+   ]
+  },
+  {
+   "name": "Kanhan",
+   "point": [
+    21.2290483,
+    79.2396426
+   ]
+  },
+  {
+   "name": "P & T colony",
+   "point": [
+    21.1867129,
+    79.0774503
+   ]
+  },
+  {
+   "name": "Model Town",
+   "point": [
+    21.1661733,
+    79.0847875
+   ]
+  },
+  {
+   "name": "Seminary Hills",
+   "point": [
+    21.1685242,
+    79.0625411
+   ]
+  },
+  {
+   "name": "Bhilgaon",
+   "point": [
+    21.1945918,
+    79.1446989
+   ]
+  },
+  {
+   "name": "Ram Nagar Square",
+   "point": [
+    21.1403399,
+    79.0554587
+   ]
+  },
+  {
+   "name": "Dattatray Nagar",
+   "point": [
+    21.1167565,
+    79.1152554
+   ]
+  },
+  {
+   "name": "Shree Nagar",
+   "point": [
+    21.111531,
+    79.078758
+   ]
+  },
+  {
+   "name": "Bhim Nagar",
+   "point": [
+    21.1102108,
+    79.0805583
+   ]
+  },
+  {
+   "name": "Police Line Takli",
+   "point": [
+    21.1775525,
+    79.072073
+   ]
+  },
+  {
+   "name": "Raj Nagar",
+   "point": [
+    21.1739629,
+    79.0764418
+   ]
+  },
+  {
+   "name": "Byramji Town",
+   "point": [
+    21.1725703,
+    79.0829949
+   ]
+  },
+  {
+   "name": "Santra Bazaar",
+   "point": [
+    21.1526386,
+    79.0909601
+   ]
+  },
+  {
+   "name": "Mominpura",
+   "point": [
+    21.1561406,
+    79.0962708
+   ]
+  },
+  {
+   "name": "Gandhi Baug",
+   "point": [
+    21.1500098,
+    79.1024282
+   ]
+  },
+  {
+   "name": "Shivaji Nagar",
+   "point": [
+    21.1390571,
+    79.0549564
+   ]
+  },
+  {
+   "name": "Dharampeth",
+   "point": [
+    21.1409684,
+    79.0624344
+   ]
+  },
+  {
+   "name": "Ramdaspeth",
+   "point": [
+    21.1365853,
+    79.0749872
+   ]
+  },
+  {
+   "name": "Dhantoli",
+   "point": [
+    21.1339435,
+    79.0805662
+   ]
+  },
+  {
+   "name": "Swaroop Nagar",
+   "point": [
+    21.1100423,
+    79.0494083
+   ]
+  },
+  {
+   "name": "Mangalwari Bazaar",
+   "point": [
+    21.1658809,
+    79.080982
+   ]
+  },
+  {
+   "name": "Dattatray Nagar",
+   "point": [
+    21.1170055,
+    79.1127244
+   ]
+  },
+  {
+   "name": "Vasant Nagar",
+   "point": [
+    21.1253363,
+    79.0704946
+   ]
+  },
+  {
+   "name": "Chandan Nagar",
+   "point": [
+    21.1316175,
+    79.1031517
+   ]
+  },
+  {
+   "name": "Techop's Garden",
+   "point": [
+    21.0950135,
+    79.1489611
+   ]
+  },
+  {
+   "name": "Jawahar Nagar",
+   "point": [
+    21.1192357,
+    79.105937
+   ]
+  },
+  {
+   "name": "Guruchhaya Society",
+   "point": [
+    21.0843123,
+    79.0750131
+   ]
+  },
+  {
+   "name": "Champa",
+   "point": [
+    21.2882272,
+    79.2464152
+   ]
+  },
+  {
+   "name": "Samta Nagar",
+   "point": [
+    21.2019152,
+    79.1036012
+   ]
+  },
+  {
+   "name": "Agne Layout",
+   "point": [
+    21.1058063,
+    79.0517023
+   ]
+  },
+  {
+   "name": "Jetwan",
+   "point": [
+    21.1060303,
+    79.0539737
+   ]
+  },
+  {
+   "name": "Shree Colony",
+   "point": [
+    21.1026978,
+    79.120282
+   ]
+  },
+  {
+   "name": "Greenview Colony",
+   "point": [
+    21.1254168,
+    79.0865302
+   ]
+  },
+  {
+   "name": "Renuka Mata Nagar",
+   "point": [
+    21.1016744,
+    79.1234236
+   ]
+  },
+  {
+   "name": "Bahadura",
+   "point": [
+    21.1017698,
+    79.1528037
+   ]
+  },
+  {
+   "name": "Reshimbag",
+   "point": [
+    21.1330905,
+    79.1097711
+   ]
+  },
+  {
+   "name": "Somwari Quarters",
+   "point": [
+    21.1256275,
+    79.1070514
+   ]
+  },
+  {
+   "name": "Raghuji Nagar",
+   "point": [
+    21.1250747,
+    79.1111292
+   ]
+  },
+  {
+   "name": "Ladikar Layout",
+   "point": [
+    21.1098512,
+    79.1055149
+   ]
+  },
+  {
+   "name": "NDCC Bank Colony",
+   "point": [
+    21.1127522,
+    79.1057507
+   ]
+  },
+  {
+   "name": "Durga Nagar",
+   "point": [
+    21.1140404,
+    79.1064801
+   ]
+  },
+  {
+   "name": "New Subhedar Layout",
+   "point": [
+    21.1137741,
+    79.1164041
+   ]
+  },
+  {
+   "name": "Jambudeep Nagar",
+   "point": [
+    21.1108172,
+    79.1097685
+   ]
+  },
+  {
+   "name": "Shri Ram Nagar",
+   "point": [
+    21.1038625,
+    79.1143726
+   ]
+  },
+  {
+   "name": "Bandhu Nagar",
+   "point": [
+    21.1929685,
+    79.0764785
+   ]
+  },
+  {
+   "name": "Wadi",
+   "point": [
+    21.1491394,
+    78.9777061
+   ]
+  },
+  {
+   "name": "Nildoh",
+   "point": [
+    21.1132952,
+    79.0013476
+   ]
+  },
+  {
+   "name": "Digdoh",
+   "point": [
+    21.1101658,
+    79.0185374
+   ]
+  },
+  {
+   "name": "Ravi Nagar",
+   "point": [
+    21.1482706,
+    79.0546679
+   ]
+  },
+  {
+   "name": "Bharat Nagar",
+   "point": [
+    21.1500075,
+    79.0462648
+   ]
+  },
+  {
+   "name": "Bidipeth",
+   "point": [
+    21.1154747,
+    79.1177278
+   ]
+  },
+  {
+   "name": "Ramgiri",
+   "point": [
+    21.1610861,
+    79.0624639
+   ]
+  },
+  {
+   "name": "Lashkaribag",
+   "point": [
+    21.1662813,
+    79.0982211
+   ]
+  },
+  {
+   "name": "Wadi",
+   "point": [
+    21.1537052,
+    79.0084079
+   ]
+  },
+  {
+   "name": "Shaniwari",
+   "point": [
+    21.1426051,
+    79.0926672
+   ]
+  },
+  {
+   "name": "Shiv Nagari",
+   "point": [
+    21.1942827,
+    79.1446012
+   ]
+  },
+  {
+   "name": "Ram Vatika",
+   "point": [
+    21.1945703,
+    79.1470367
+   ]
+  },
+  {
+   "name": "Bhilcity",
+   "point": [
+    21.19366,
+    79.1466558
+   ]
+  },
+  {
+   "name": "Tiwari Nagar",
+   "point": [
+    21.1934699,
+    79.1455239
+   ]
+  },
+  {
+   "name": "Agrasen Nagar",
+   "point": [
+    21.1922846,
+    79.146409
+   ]
+  },
+  {
+   "name": "Rishikesh Town Phase 1",
+   "point": [
+    21.1964809,
+    79.1412163
+   ]
+  },
+  {
+   "name": "Rishikesh Town Phase 3",
+   "point": [
+    21.1976962,
+    79.1436088
+   ]
+  },
+  {
+   "name": "Triratna Colony",
+   "point": [
+    21.1974086,
+    79.145546
+   ]
+  },
+  {
+   "name": "Parmatma Ek Nagar",
+   "point": [
+    21.1966143,
+    79.1452352
+   ]
+  },
+  {
+   "name": "Buddha Nagari",
+   "point": [
+    21.1977581,
+    79.1470307
+   ]
+  },
+  {
+   "name": "Patil Nagar",
+   "point": [
+    21.1920345,
+    79.1398001
+   ]
+  },
+  {
+   "name": "Lokvihar Park",
+   "point": [
+    21.1958282,
+    79.1463554
+   ]
+  },
+  {
+   "name": "Shree Hari Nagari",
+   "point": [
+    21.1945553,
+    79.148131
+   ]
+  },
+  {
+   "name": "Shiv Arcade",
+   "point": [
+    21.197096,
+    79.1480264
+   ]
+  },
+  {
+   "name": "Khasala",
+   "point": [
+    21.2009271,
+    79.1334271
+   ]
+  },
+  {
+   "name": "Bhole Nagar",
+   "point": [
+    21.1021026,
+    79.1146237
+   ]
+  },
+  {
+   "name": "Sanjay Gandhi Nagar",
+   "point": [
+    21.1057371,
+    79.1159405
+   ]
+  },
+  {
+   "name": "Bhagyashri Nagar",
+   "point": [
+    21.1050739,
+    79.1174332
+   ]
+  },
+  {
+   "name": "Kapsi Khurd",
+   "point": [
+    21.1447368,
+    79.1812312
+   ]
+  },
+  {
+   "name": "Kharabi",
+   "point": [
+    21.1174007,
+    79.147036
+   ]
+  },
+  {
+   "name": "Bidgaon",
+   "point": [
+    21.1302193,
+    79.1688888
+   ]
+  },
+  {
+   "name": "Tarodi Khurd",
+   "point": [
+    21.1183658,
+    79.1616847
+   ]
+  },
+  {
+   "name": "Pipla",
+   "point": [
+    21.0815978,
+    79.1203694
+   ]
+  },
+  {
+   "name": "Besa",
+   "point": [
+    21.0847512,
+    79.09447
+   ]
+  },
+  {
+   "name": "Nandanvan",
+   "point": [
+    21.1375622,
+    79.1226825
+   ]
+  },
+  {
+   "name": "Mahal",
+   "point": [
+    21.1429969,
+    79.1101819
+   ]
+  },
+  {
+   "name": "Itwari",
+   "point": [
+    21.1569338,
+    79.1102582
+   ]
+  },
+  {
+   "name": "Suradevi",
+   "point": [
+    21.2470823,
+    79.1205847
+   ]
+  },
+  {
+   "name": "Tarodi Budruk",
+   "point": [
+    21.1177381,
+    79.1800921
+   ]
+  },
+  {
+   "name": "Sawarmendha",
+   "point": [
+    21.2789275,
+    79.007417
+   ]
+  },
+  {
+   "name": "Gunthi",
+   "point": [
+    21.2679449,
+    79.0433586
+   ]
+  },
+  {
+   "name": "Lonkhairi",
+   "point": [
+    21.2775028,
+    79.0605837
+   ]
+  },
+  {
+   "name": "Khapri",
+   "point": [
+    21.2641456,
+    79.1101509
+   ]
+  },
+  {
+   "name": "Bina",
+   "point": [
+    21.2646705,
+    79.1636073
+   ]
+  },
+  {
+   "name": "Bhanegaon",
+   "point": [
+    21.2693196,
+    79.1397732
+   ]
+  },
+  {
+   "name": "Nanda",
+   "point": [
+    21.2705194,
+    79.0801585
+   ]
+  },
+  {
+   "name": "Dorli",
+   "point": [
+    21.2803171,
+    79.163382
+   ]
+  },
+  {
+   "name": "Rohana",
+   "point": [
+    21.2731888,
+    79.1756773
+   ]
+  },
+  {
+   "name": "orehat",
+   "point": [
+    21.2334423,
+    79.196856
+   ]
+  },
+  {
+   "name": "Juna Kamthi",
+   "point": [
+    21.2496322,
+    79.1819537
+   ]
+  },
+  {
+   "name": "Gondagaon",
+   "point": [
+    21.2608461,
+    79.205879
+   ]
+  },
+  {
+   "name": "Tikadi",
+   "point": [
+    21.2574815,
+    79.2261457
+   ]
+  },
+  {
+   "name": "Sihora",
+   "point": [
+    21.2078588,
+    79.2411125
+   ]
+  },
+  {
+   "name": "Dongargaon",
+   "point": [
+    21.0127672,
+    79.2316174
+   ]
+  },
+  {
+   "name": "Lanjala",
+   "point": [
+    21.0294018,
+    79.2331302
+   ]
+  },
+  {
+   "name": "Wadegaon (kale)",
+   "point": [
+    21.0379688,
+    79.1921622
+   ]
+  },
+  {
+   "name": "Khalasania",
+   "point": [
+    21.0600023,
+    79.1923714
+   ]
+  },
+  {
+   "name": "Mohadi",
+   "point": [
+    21.0593314,
+    79.2198157
+   ]
+  },
+  {
+   "name": "Kuchadi",
+   "point": [
+    21.0620748,
+    79.2284202
+   ]
+  },
+  {
+   "name": "Pachgaon",
+   "point": [
+    21.0225619,
+    79.1670942
+   ]
+  },
+  {
+   "name": "Khapri Raja",
+   "point": [
+    21.0188264,
+    79.188745
+   ]
+  },
+  {
+   "name": "Surgaon",
+   "point": [
+    21.0210697,
+    79.2039907
+   ]
+  },
+  {
+   "name": "Vihirgaon",
+   "point": [
+    21.088229,
+    79.1623145
+   ]
+  },
+  {
+   "name": "Umergaon",
+   "point": [
+    21.0729174,
+    79.1718042
+   ]
+  },
+  {
+   "name": "Adyali",
+   "point": [
+    21.0682671,
+    79.1489679
+   ]
+  },
+  {
+   "name": "Kalamana",
+   "point": [
+    21.0602325,
+    79.1628241
+   ]
+  },
+  {
+   "name": "Dhamana",
+   "point": [
+    21.0461247,
+    79.1359699
+   ]
+  },
+  {
+   "name": "Bela",
+   "point": [
+    21.0488004,
+    79.0931133
+   ]
+  },
+  {
+   "name": "Kharsoli",
+   "point": [
+    21.0398563,
+    79.1106498
+   ]
+  },
+  {
+   "name": "Chikana",
+   "point": [
+    21.0235434,
+    79.1378474
+   ]
+  },
+  {
+   "name": "Warada",
+   "point": [
+    21.028826,
+    79.0798044
+   ]
+  },
+  {
+   "name": "Rui",
+   "point": [
+    21.0201684,
+    79.0729594
+   ]
+  },
+  {
+   "name": "Salai Gadhani",
+   "point": [
+    21.0138589,
+    79.1265607
+   ]
+  },
+  {
+   "name": "Kaldongri",
+   "point": [
+    21.0009085,
+    79.1077638
+   ]
+  },
+  {
+   "name": "Banwadi",
+   "point": [
+    21.001795,
+    79.0910321
+   ]
+  },
+  {
+   "name": "Khairi Bk",
+   "point": [
+    21.0966824,
+    78.9331305
+   ]
+  },
+  {
+   "name": "Dhanoli",
+   "point": [
+    21.0051804,
+    79.0043753
+   ]
+  },
+  {
+   "name": "Kotewada",
+   "point": [
+    21.0192771,
+    78.9989144
+   ]
+  },
+  {
+   "name": "Gumgaon",
+   "point": [
+    21.0158519,
+    78.9984745
+   ]
+  },
+  {
+   "name": "Khadka",
+   "point": [
+    21.0458794,
+    78.9871126
+   ]
+  },
+  {
+   "name": "Mondha",
+   "point": [
+    21.0459895,
+    78.9572114
+   ]
+  },
+  {
+   "name": "Ukhali",
+   "point": [
+    21.0468757,
+    78.9425021
+   ]
+  },
+  {
+   "name": "Sangam",
+   "point": [
+    21.1062314,
+    78.9436716
+   ]
+  },
+  {
+   "name": "Khairi",
+   "point": [
+    21.1045899,
+    78.9352494
+   ]
+  },
+  {
+   "name": "Kinhi",
+   "point": [
+    21.0762762,
+    78.9332002
+   ]
+  },
+  {
+   "name": "Dhanoli",
+   "point": [
+    21.0775326,
+    78.9319289
+   ]
+  },
+  {
+   "name": "Tonda Khairi",
+   "point": [
+    21.2817867,
+    78.9622539
+   ]
+  },
+  {
+   "name": "Belori Bk",
+   "point": [
+    21.2755533,
+    78.9815605
+   ]
+  },
+  {
+   "name": "Walani",
+   "point": [
+    21.2616909,
+    78.9760029
+   ]
+  },
+  {
+   "name": "Khairi (lakhmaji)",
+   "point": [
+    21.2536719,
+    78.9557683
+   ]
+  },
+  {
+   "name": "Pardi",
+   "point": [
+    21.2479373,
+    78.961755
+   ]
+  },
+  {
+   "name": "Gowari",
+   "point": [
+    21.2698245,
+    78.9476359
+   ]
+  },
+  {
+   "name": "Sindi",
+   "point": [
+    21.2738687,
+    78.9369661
+   ]
+  },
+  {
+   "name": "Yerla",
+   "point": [
+    21.208479,
+    78.9656281
+   ]
+  },
+  {
+   "name": "Dahegaon",
+   "point": [
+    21.2117296,
+    78.9477861
+   ]
+  },
+  {
+   "name": "Alesar",
+   "point": [
+    21.1670942,
+    78.9438379
+   ]
+  },
+  {
+   "name": "Khadgaon",
+   "point": [
+    21.1840016,
+    78.9540625
+   ]
+  },
+  {
+   "name": "Sahuli",
+   "point": [
+    21.1872128,
+    78.941853
+   ]
+  },
+  {
+   "name": "Bela",
+   "point": [
+    21.0487807,
+    79.0930761
+   ]
+  }
+ ],
+ "parking": [
+  {
+   "id": "node/3143169178",
+   "point": [
+    21.160908,
+    79.0912979
+   ],
+   "name": "Wahan Thikana",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "node/3201880900",
+   "point": [
+    21.1291305,
+    79.0677933
+   ],
+   "name": "Mapped parking 2",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "node/5873566546",
+   "point": [
+    21.1077755,
+    79.0695771
+   ],
+   "name": "Mapped parking 3",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "node/6223674262",
+   "point": [
+    21.1497163,
+    79.0048794
+   ],
+   "name": "Bombay Truck Terminus",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "node/10238293576",
+   "point": [
+    21.1767595,
+    79.0616622
+   ],
+   "name": "Mapped parking 5",
+   "kind": "Parking",
+   "access": "permit",
+   "capacity": "unknown"
+  },
+  {
+   "id": "node/11911714409",
+   "point": [
+    21.1446347,
+    79.1159677
+   ],
+   "name": "Mapped parking 6",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "node/12596390243",
+   "point": [
+    21.184015,
+    79.125436
+   ],
+   "name": "Mapped parking 7",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "node/12596432376",
+   "point": [
+    21.180477,
+    79.1226509
+   ],
+   "name": "Mapped parking 8",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/27112505",
+   "point": [
+    21.1332726,
+    79.0465285
+   ],
+   "name": "Mapped parking 9",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/189373919",
+   "point": [
+    21.1206736,
+    79.1143673
+   ],
+   "name": "Mapped parking 10",
+   "kind": "Parking",
+   "access": "yes",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/264887307",
+   "point": [
+    21.0899113,
+    79.056257
+   ],
+   "name": "Mapped parking 11",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/327124901",
+   "point": [
+    21.1640025,
+    79.0611874
+   ],
+   "name": "Mapped parking 12",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/387468043",
+   "point": [
+    21.1245981,
+    79.0904307
+   ],
+   "name": "Mapped parking 13",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/463130899",
+   "point": [
+    21.1713528,
+    79.0811661
+   ],
+   "name": "Mapped parking 14",
+   "kind": "Parking",
+   "access": "private",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/554219926",
+   "point": [
+    21.1231546,
+    79.0704839
+   ],
+   "name": "Mapped parking 15",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/616867312",
+   "point": [
+    21.1714086,
+    79.0795803
+   ],
+   "name": "Mapped parking 16",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/657136115",
+   "point": [
+    21.1247523,
+    79.0905015
+   ],
+   "name": "Mapped parking 17",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1059541305",
+   "point": [
+    21.1225527,
+    79.0511484
+   ],
+   "name": "Mapped parking 18",
+   "kind": "Parking",
+   "access": "yes",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1059541308",
+   "point": [
+    21.1228209,
+    79.0519905
+   ],
+   "name": "Mapped parking 19",
+   "kind": "Parking",
+   "access": "private",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1059541309",
+   "point": [
+    21.122374,
+    79.0528178
+   ],
+   "name": "Mapped parking 20",
+   "kind": "Parking",
+   "access": "private",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1059541310",
+   "point": [
+    21.1222345,
+    79.0528212
+   ],
+   "name": "Mapped parking 21",
+   "kind": "Parking",
+   "access": "private",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1059541313",
+   "point": [
+    21.1216158,
+    79.0518447
+   ],
+   "name": "Mapped parking 22",
+   "kind": "Parking",
+   "access": "customers",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1119416843",
+   "point": [
+    21.1775605,
+    79.0614934
+   ],
+   "name": "Mapped parking 23",
+   "kind": "Parking",
+   "access": "private",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1119416859",
+   "point": [
+    21.1753193,
+    79.0604895
+   ],
+   "name": "Mapped parking 24",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1119416874",
+   "point": [
+    21.1778776,
+    79.0614718
+   ],
+   "name": "Mapped parking 25",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1150930048",
+   "point": [
+    21.1237785,
+    79.0510183
+   ],
+   "name": "Mapped parking 26",
+   "kind": "Parking",
+   "access": "customers",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1150930049",
+   "point": [
+    21.1243946,
+    79.0514821
+   ],
+   "name": "Mapped parking 27",
+   "kind": "Parking",
+   "access": "customers",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1150930052",
+   "point": [
+    21.123101,
+    79.0504507
+   ],
+   "name": "Mapped parking 28",
+   "kind": "Parking",
+   "access": "customers",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1168293417",
+   "point": [
+    21.1862218,
+    79.0793488
+   ],
+   "name": "Mapped parking 29",
+   "kind": "Parking",
+   "access": "customers",
+   "capacity": "50"
+  },
+  {
+   "id": "way/1225840506",
+   "point": [
+    21.150168,
+    79.0806943
+   ],
+   "name": "Mapped parking 30",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1251505028",
+   "point": [
+    21.136731,
+    79.0919139
+   ],
+   "name": "Mapped parking 31",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1258972331",
+   "point": [
+    21.1421786,
+    79.1128715
+   ],
+   "name": "Mapped parking 32",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1259069949",
+   "point": [
+    21.1497132,
+    79.1027998
+   ],
+   "name": "Mapped parking 33",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1259598638",
+   "point": [
+    21.1462613,
+    79.1096195
+   ],
+   "name": "Mapped parking 34",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1259656572",
+   "point": [
+    21.1365806,
+    79.0967011
+   ],
+   "name": "Mapped parking 35",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1265412240",
+   "point": [
+    21.1365251,
+    79.0951738
+   ],
+   "name": "Mapped parking 36",
+   "kind": "Parking",
+   "access": "private",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1270373616",
+   "point": [
+    21.1481279,
+    79.0983298
+   ],
+   "name": "Mapped parking 37",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1274369299",
+   "point": [
+    21.1365861,
+    79.0902703
+   ],
+   "name": "Mapped parking 38",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1283616552",
+   "point": [
+    21.1398555,
+    79.0931945
+   ],
+   "name": "Mapped parking 39",
+   "kind": "Parking",
+   "access": "yes",
+   "capacity": "unknown"
+  },
+  {
+   "id": "way/1311698052",
+   "point": [
+    21.1529661,
+    79.0877091
+   ],
+   "name": "Mapped parking 40",
+   "kind": "Parking",
+   "access": "Access unknown",
+   "capacity": "unknown"
+  }
+ ]
+}

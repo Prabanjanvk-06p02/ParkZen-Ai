@@ -1,0 +1,39 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: parkflow
+      POSTGRES_DB: parkflow
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U parkflow"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+  redis:
+    image: redis:7-alpine
+  api:
+    build: .
+    environment:
+      APP_ENV: production
+      DATABASE_URL: postgresql+psycopg://parkflow:${POSTGRES_PASSWORD}@db:5432/parkflow
+      REDIS_URL: redis://redis:6379
+      MAPBOX_TOKEN: ${MAPBOX_TOKEN:-}
+      OSRM_FOOT_URL: ${OSRM_FOOT_URL:-}
+      CORS_ORIGINS: http://127.0.0.1:5177
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_started
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "127.0.0.1:5177:80"
+    depends_on: [api]
+volumes:
+  pgdata:

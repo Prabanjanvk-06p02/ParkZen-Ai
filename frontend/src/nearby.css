@@ -1,0 +1,101 @@
+.discovery,
+.nearFilters {
+  display: flex;
+  gap: 6px;
+}
+.discovery {
+  padding: 10px 15px 0;
+}
+.discovery button,
+.nearFilters button {
+  padding: 8px 5px;
+  font-size: 12px;
+  flex: 1;
+  color: var(--muted);
+  border-radius: 9px;
+  background: var(--bg);
+}
+.discovery .current,
+.nearFilters .active {
+  background: var(--mint);
+  color: var(--green);
+  box-shadow: inset 0 0 0 1px #09ad8055;
+}
+.nearFilters {
+  margin-top: 12px;
+}
+.nearInfo {
+  font-size: 11px;
+}
+.nearRow {
+  display: flex;
+  width: 100%;
+  text-align: left;
+  gap: 10px;
+  padding: 13px 0;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  justify-content: flex-start;
+}
+.nearRow .right {
+  margin-left: auto;
+  flex-shrink: 0;
+  text-align: right;
+}
+.nearRow small {
+  display: block;
+  font-size: 11px;
+  margin-top: 4px;
+}
+.lot:not(.mini) {
+  font-size: 11px;
+  white-space: nowrap;
+  gap: 3px;
+}
+.lot.homeLot b,
+.residential {
+  background: #eb8b2b;
+  color: white;
+}
+.mapped {
+  background: #eee5ff;
+  color: #7046b8;
+}
+.layerBox {
+  max-height: calc(100% - 110px);
+  overflow: auto;
+  bottom: 64px;
+}
+.layerBox hr {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid var(--border);
+}
+.layerBox input[type="radio"] {
+  width: 16px;
+  accent-color: var(--accent);
+}
+@media (max-width: 760px) {
+  .layerBox {
+    bottom: 25px;
+    max-height: calc(100% - 80px);
+  }
+  .discovery {
+    padding: 3px 13px;
+  }
+  .discovery button {
+    padding: 5px 0;
+  }
+  .nearRow {
+    padding: 9px 0;
+  }
+  .attribution {
+    font-size: 9px;
+  }
+  .nearFilters button {
+    font-size: 11px;
+  }
+  .sheet:has(.nearRow) {
+    height: 58%;
+  }
+}
